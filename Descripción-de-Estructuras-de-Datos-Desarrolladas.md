@@ -1,0 +1,1 @@
+Para este proyecto se uso una lista enlazada para contener los nodos que actuaran como compuertas lógicas. Esto debido a que una lista enlazada es más dinámica que otras estructuras de datos. En esta lista los nodos de la lista serán las compuertas del circuito y las lineas que conectan las compuertas también serán lineas pero menos complejas.
