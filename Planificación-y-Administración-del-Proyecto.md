@@ -40,7 +40,7 @@
 * Obtener datos
 * Verificar resultado
 
-##Como usuario quiero poder obtener el resultado de mi circuito
+## Como usuario quiero poder obtener el resultado de mi circuito
 * Obtener resultado
 * Mostrar resultado
 
