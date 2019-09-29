@@ -3,7 +3,7 @@
 * Como usuario quiero poder seleccionar una compuerta
 * Como usuario quiero poder eliminar una compuerta 
 * Como usuario quiero poder arrastrar la compuerta
-* Como usuario quiero poder generar una linea de un colo aleatorio
+* Como usuario quiero poder generar una linea de un color aleatorio
 * Como usuario quiero poder conectar la puerta con la linea
 * Como usuario quiero poder ejecutar mi circuito
 * Como usuario quiero poder obtener el resultado de mi circuito
