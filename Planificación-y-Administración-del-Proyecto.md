@@ -8,7 +8,7 @@
 * Como usuario quiero poder ejecutar mi circuito
 * Como usuario quiero poder obtener el resultado de mi circuito
 * Como usuario quiero poder obtener una tabla de verdad a base de mi circuito
-* Como usuario quiero poder guardar mi modelo en la paleta donde se encuentran las compuertas
+* Como usuario quiero poder guardar mi modelo en la paleta
 
 # Historias de Usuario en Tareas
 
