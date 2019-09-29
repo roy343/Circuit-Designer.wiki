@@ -92,7 +92,7 @@
 # Historias de usuario por criticalidad
 
 
-![](![Criticalidad](https://user-images.githubusercontent.com/28927252/65841294-053cd280-e2de-11e9-9fe5-74073fe24bfb.PNG))
+[[https://user-images.githubusercontent.com/28927252/65841294-053cd280-e2de-11e9-9fe5-74073fe24bfb.PNG]]
 
  
 
