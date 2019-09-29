@@ -50,6 +50,53 @@
 * Crear tabla
 * Mostrar tabla
 
+## Como usuario quiero poder guardar mi modelo en la tableta
+* Obtener circuito
+* Guardar circuito
+
+#Plan de iteraciones
+
+## Primera iteración
+
+* Mostrar ventana
+* Mostrar paleta
+* Mostrar compuertas
+* Detectar click
+* Seleccionar compuerta
+* Eliminar compuerta
+* Detectar drag
+* Mover compuerta
+* Detectar click
+* Mostrar linea
+
+# Segunda iteración
+
+* Detectar drag
+* Modificar linea
+* Conectar con la compuerta
+* Compartir datos
+* Obtener datos
+* Verificar resultado
+
+# Tercera iteración
+
+* Obtener resultado
+* Verificar resultado
+* Obtener datos
+* Ordenar datos
+* Crear tabla 
+* Mostrar tabla
+* Obtener circuito
+* Guardar circuito
+
+# Historias de usuario por criticalidad
+
+
+
+ 
+
+
+
 
 
 
