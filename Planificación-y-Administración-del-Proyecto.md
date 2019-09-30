@@ -54,7 +54,7 @@
 * Obtener circuito
 * Guardar circuito
 
-#Plan de iteraciones
+# Plan de iteraciones
 
 ## Primera iteración
 
