@@ -4,4 +4,4 @@ Las compuertas están encargadas de devolver información en base a la informaci
 
 # Circuito
 
-En el circuito es donde se conectaran las compuertas. 
+En el circuito es una lista donde se conectan las compuertas. Una vez que las compuertas deseadas están conectadas al circuito este se prueba. Para probar el circuito se toman los valores booleanos al final de la lista para comprobar si el circuito funciona o no, los valores se obtiene a base de todos las compuertas anteriores y los valores que retornan.  
